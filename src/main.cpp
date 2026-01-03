@@ -27,7 +27,6 @@ void loop() {
 
   int speed = 0;
 
-  // Zone morte autour du centre
   if (yValue > 550) {
     digitalWrite(DIRA_PIN, HIGH);
     digitalWrite(DIRB_PIN, LOW);
@@ -39,7 +38,7 @@ void loop() {
     speed = map(yValue, 470, 0, 0, 255);
   }
   else {
-    speed = 0; // arrêt moteur
+    speed = 0;
   }
 
   analogWrite(ENABLE_PIN, speed);
